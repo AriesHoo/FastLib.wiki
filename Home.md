@@ -1,1 +1,3 @@
-Welcome to the FastLib wiki!
+## 概述
+
+FastLib 一个Android项目级快速开发框架,节约大部分写常用功能时间以实现更多项目业务功能及体验上的优化
