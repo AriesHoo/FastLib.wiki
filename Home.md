@@ -1,6 +1,7 @@
 ## 概述
 
-FastLib 一个Android项目级快速开发框架,节约大部分写常用功能时间以实现更多项目业务功能及体验上的优化
+FastLib 是一个整合了常用主流开源项目的 Android 快速搭建UI库, 其中包含 Retrofit、RxJava 、RxAndroid、RxLifecycle等三方库, 并且提供较多的基础Activity与Fragment如快速搭建微信类tab+fragment 的FastMainActivity、快速搭建包含TitleBar的FastTitleActivity及FastTitleFragment、快速搭建列表刷新的FastRefreshLoadActivity及FastRefreshLoadFragment，并提供快速配置Retrofit相关功能解决添加统一请求header及多url等常见功能。FastLib 只是一个快速搭建UI及网络请求的库，是常用三方库的一个封装集合,可以在此基础上做MVP、MVVM等框架的扩展。
+该wiki是基于2.2.12版本编写,后期重大变更会同步更新。
 
 ## 主要功能
 
