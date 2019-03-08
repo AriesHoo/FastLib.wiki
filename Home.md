@@ -1449,9 +1449,9 @@ private void uploadFile(List<String> listFile) {
 * View **getRootView(Activity activity)**  获取Activity 根布局 
 * String **getVersionName(Context context)** 获取版本名
 * int **getVersionCode(Context context)** 获取版本号
-* boolean **isClassExist(String className)**获取某个Class是否存在 用于判断是否导入某个库
+* boolean **isClassExist(String className)** 获取某个Class是否存在 用于判断是否导入某个库
 * boolean **isRunningForeground(Context context, String packageName)** 是否某个应用前台运行
-* boolean **isTablet(Context context)**是否平板设备
+* boolean **isTablet(Context context)** 是否平板设备
 * void **jumpMarket(Context mContext, String packageName)** 跳转应用市场某个应用详情页-用于评价
 * void **setActivitySingleFlag(int flag)** 设置只启动Activity 一个的flag
 * void **startActivity(Context context, Class<? extends Activity> activity, Bundle bundle, boolean isSingle)** 跳转Activity 
