@@ -42,12 +42,12 @@
 
 ## 一、开发准备
 
->1、开发者需要具有一定的 Android 开发能力,以及自我解决问题的能力
-2、开发者需对**Retrofit2.x**及**RxJava2.x**有一定了解,至少项目中使用过
-3、本库建议直接使用 **Gradle** 远程依赖, 框架已经提供了很多用于扩展的接口, 足以满足日常需求
-4、多看注释`FastLib`注释还是很多的，每个类更新记录得也较详细
-5、注意解决**Androidx**与**support**包不能共存问题-建议可以使用**Android Studio** 带的**Refactor->Migrate to AndroidX**功能
-6、本库是笔者业余时间开发、在自己项目中也在使用，会及时的更新和维护。如有使用过程BUG请先参看[**issus**](https://github.com/AriesHoo/FastLib/issues)没有解决的[**提交新issue**](https://github.com/AriesHoo/FastLib/issues/new) ,提交中一定要说明**使用版本**,能提交使用代码最佳
+* 1、开发者需要具有一定的 **Android**  开发能力,以及自我解决问题的能力
+* 2、开发者需对 **Retrofit2.x** 及 **RxJava2.x** 有一定了解,至少项目中使用过
+* 3、本库建议直接使用 **Gradle** 远程依赖, 框架已经提供了很多用于扩展的接口, 足以满足日常需求
+* 4、多看注释`FastLib`注释还是很多的，每个类更新记录得也较详细
+* 5、注意解决**Androidx**与**support**包不能共存问题-建议可以使用**Android Studio** 带的**Refactor->Migrate to AndroidX**功能
+* 6、本库是笔者业余时间开发、在自己项目中也在使用，会及时的更新和维护。如有使用过程BUG请先参看[**issus**](https://github.com/AriesHoo/FastLib/issues)没有解决的[**提交新issue**](https://github.com/AriesHoo/FastLib/issues/new) ,提交中一定要说明**使用版本**,能提交使用代码最佳
 
 ### 1.1 Gradle配置
 
@@ -203,8 +203,8 @@ android {
   FastManager.init(this);
 ~~~
 
->1、开发者最简必须调用以上方法进行初始化，`FastLib`会内部实现默认效果、默认效果取自**fast_colors.xml**、**fast_dimens.xml**、**fast_strings.xml** 配置
->2、开发者可将**fast_colors.xml**、**fast_dimens.xml**、**fast_strings.xml** 复制进app的**values**下进行部分参数的修改以达到UI自定义效果
+* 1、开发者最简必须调用以上方法进行初始化，`FastLib`会内部实现默认效果、默认效果取自**fast_colors.xml**、**fast_dimens.xml**、**fast_strings.xml** 配置
+* 2、开发者可将**fast_colors.xml**、**fast_dimens.xml**、**fast_strings.xml** 复制进app的**values**下进行部分参数的修改以达到UI自定义效果
 
 #### 2.2.2 详细初始化
 
@@ -250,10 +250,10 @@ android {
 
 #### 2.2.3 Activity滑动返回SwipeBackLayout设置
 
-> 1、该功能依赖`BGASwipeBackLayout-Android`,可不用应用主题设置 **<item name="android:windowIsTranslucent">true</item>** ,虽说加上属性效果更佳，但是会引起两个情况**(一)targetSdk设置成27及以上如果Activity有设置屏幕横竖屏操作会造成应用崩溃 Only fullscreen activities can request orientation** (二)**快速点击跳转页面相关按钮一定概率显示系统桌面**;开发者自行决定
-> 2、`FastLib`注册生命周期回调并在**onActivityCreated**回调进行相关设置,故可以对其它三方库里的Activity实现相同滑动返回效果
-> 3、回调中传递**Activity**对象,开发者也可通过该对象过滤掉你不想执行的操作
-> 4、如果整个应用不想使用滑动返回功能**isSwipeBackEnable return false**即可
+* 1、该功能依赖`BGASwipeBackLayout-Android`,可不用应用主题设置 **<item name="android:windowIsTranslucent">true</item>** ,虽说加上属性效果更佳，但是会引起两个情况**(一)targetSdk设置成27及以上如果Activity有设置屏幕横竖屏操作会造成应用崩溃 Only fullscreen activities can request orientation** (二)**快速点击跳转页面相关按钮一定概率显示系统桌面**;开发者自行决定
+*  2、`FastLib`注册生命周期回调并在**onActivityCreated**回调进行相关设置,故可以对其它三方库里的Activity实现相同滑动返回效果
+*  3、回调中传递**Activity**对象,开发者也可通过该对象过滤掉你不想执行的操作
+*  4、如果整个应用不想使用滑动返回功能**isSwipeBackEnable return false**即可
 
 ~~~
    /**
@@ -319,8 +319,8 @@ android {
 
 #### 2.2.4 标题栏TitleBarView设置
 
->1、该功能依赖`UIWidget:widget-core`库,**TitleBarView**支持左、右文字图标、主副标题 跑马灯、自定义左、中、右View功能,默认支持沉浸式及状态栏文字颜色
->2、回调了**TitleBarView**对象及**TitleBarView**所在**Class**,可设置统一属性及根据**Class**做差异化
+* 1、该功能依赖`UIWidget:widget-core`库,**TitleBarView**支持左、右文字图标、主副标题 跑马灯、自定义左、中、右View功能,默认支持沉浸式及状态栏文字颜色
+* 2、回调了**TitleBarView**对象及**TitleBarView**所在**Class**,可设置统一属性及根据**Class**做差异化
 
 ~~~
    /**
@@ -354,8 +354,8 @@ android {
 
 #### 2.2.5 下拉刷新头SmartRefreshLayout设置 
 
-> 1、该功能依赖`SmartRefreshLayout`库,回调中携带**SmartRefreshLayout**对象,可以设置其它丰富属性
->2、`SmartRefreshLayout`库拥有多种官方刷新头,如需特殊定制,参看[**自定义Header**](https://github.com/scwang90/SmartRefreshLayout/blob/master/art/md_custom.md)
+* 1、该功能依赖`SmartRefreshLayout`库,回调中携带**SmartRefreshLayout**对象,可以设置其它丰富属性
+* 2、`SmartRefreshLayout`库拥有多种官方刷新头,如需特殊定制,参看[**自定义Header**](https://github.com/scwang90/SmartRefreshLayout/blob/master/art/md_custom.md)
 
 ~~~
    /**
@@ -379,8 +379,8 @@ android {
 
 #### 2.2.6 Adapter 加载更多BaseQuickAdapter设置 
 
->1、该功能依赖`BaseRecyclerViewAdapterHelper`库，回调中携带**BaseQuickAdapter**对象可以设置其它统一属性,如**加载动画**等
->2、`FastLib`自定义**FastLoadMoreView**扩展原库**LoadMoreView**支持属性自定义
+* 1、该功能依赖`BaseRecyclerViewAdapterHelper`库，回调中携带**BaseQuickAdapter**对象可以设置其它统一属性,如**加载动画**等
+* 2、`FastLib`自定义**FastLoadMoreView**扩展原库**LoadMoreView**支持属性自定义
 
 ~~~
    /**
@@ -465,9 +465,9 @@ android {
 
 #### 2.2.9 网络请求成功/失败结果处理
 
-> 1、请求成功主要用于实现**IFastRefreshLoadView**接口通过**FastRefreshLoadDelegate**代理的**FastRefreshLoadActivity**及**FastRefreshLoadFragment**用于列表数据加载成功后相关统一逻辑处理，并在成功回调**_onNext**调用**FastManager.getInstance().getHttpRequestControl().httpRequestSuccess(IHttpRequestControl httpRequestControl, List<?> list, OnHttpRequestListener listene);**方可全局处理;目前想到这种全局处理方式
->2、请求失败需在**RxJava** subscribe使用**FastObserver**或**FastLoadingObserver**,如列表请求如**FastRefreshLoadActivity**及**FastRefreshLoadFragment**子类需传递**IHttpRequestControl**可处理多布局等
->3、如开发者自定自定义**subscribe**,只需参看**FastObserver**或**FastLoadingObserver**将**onError**中**Throwable**调用**FastManager.getInstance().getHttpRequestControl().httpRequestError(mHttpRequestControl, e);**即可全局处理异常信息
+*  1、请求成功主要用于实现**IFastRefreshLoadView**接口通过**FastRefreshLoadDelegate**代理的**FastRefreshLoadActivity**及**FastRefreshLoadFragment**用于列表数据加载成功后相关统一逻辑处理，并在成功回调**_onNext**调用**FastManager.getInstance().getHttpRequestControl().httpRequestSuccess(IHttpRequestControl httpRequestControl, List<?> list, OnHttpRequestListener listene);**方可全局处理;目前想到这种全局处理方式
+* 2、请求失败需在**RxJava** subscribe使用**FastObserver**或**FastLoadingObserver**,如列表请求如**FastRefreshLoadActivity**及**FastRefreshLoadFragment**子类需传递**IHttpRequestControl**可处理多布局等
+* 3、如开发者自定自定义**subscribe**,只需参看**FastObserver**或**FastLoadingObserver**将**onError**中**Throwable**调用**FastManager.getInstance().getHttpRequestControl().httpRequestError(mHttpRequestControl, e);**即可全局处理异常信息
 
 ~~~
  @Override
@@ -588,7 +588,7 @@ android {
         }
 ~~~
 
->列表网络请求示例
+* 列表网络请求示例
 
 ~~~
    @Override
@@ -608,7 +608,7 @@ android {
     }
 ~~~
 
->非列表请求示例
+* 非列表请求示例
 
 ~~~
  AccountRepository.getInstance().getUserInfo()
@@ -622,9 +622,9 @@ android {
 ~~~
 #### 2.2.10 加载等待Dialog设置 
 
->1、需**RxJava** subscribe使用 **FastLoadingObserver**方可全局使用统一加载等待Loading Dialog
->2、在**LoadingDialog** 返回 **FastLoadDialog** 并将开发者想要的**Dialog**设置即可全局使用
->3、常用效果**Dialog** 使用`UIWidget:widget-core`库中**UIProgressDialog**进行常用**Dialog**样式设置,如需个性化自定义即可
+* 1、需**RxJava** subscribe使用 **FastLoadingObserver**方可全局使用统一加载等待Loading Dialog
+* 2、在**LoadingDialog** 返回 **FastLoadDialog** 并将开发者想要的**Dialog**设置即可全局使用
+* 3、常用效果**Dialog** 使用`UIWidget:widget-core`库中**UIProgressDialog**进行常用**Dialog**样式设置,如需个性化自定义即可
 
 ~~~
   @Nullable
@@ -638,7 +638,7 @@ android {
 ~~~
 
 
->网络请求示例
+* 网络请求示例
 ~~~
 UserRepository.getInstance().loginPhone(account, password)
                 .compose(activity.bindUntilEvent(ActivityEvent.DESTROY))
@@ -800,8 +800,8 @@ UserRepository.getInstance().loginPhone(account, password)
 
 #### 2.2.12 Activity 按键监听-控制系统音量等
 
->1、`FastLib`默认支持**BasisActivity**,主要对**Activity**的onKeyXXX事件进行全局控制,可用于**音量键监控**等
->2、如自定义Activity也想全局监控,参看**BasisActivity**代码,执行**FastManager.getInstance().getActivityKeyEventControl().onKeyXXX**即可
+* 1、`FastLib`默认支持**BasisActivity**,主要对**Activity**的onKeyXXX事件进行全局控制,可用于**音量键监控**等
+* 2、如自定义Activity也想全局监控,参看**BasisActivity**代码,执行**FastManager.getInstance().getActivityKeyEventControl().onKeyXXX**即可
 
 * 按键监听**onKeyDown**-;可控制音量键不显示系统UI,如**抖音**,返回值表示是否消费该事件，与系统一致。
 
@@ -825,8 +825,8 @@ UserRepository.getInstance().loginPhone(account, password)
 
 #### 2.2.13 Activity事件派发-点击非EditText关闭软键盘等
 
->1、`FastLib`默认支持**BasisActivity**,主要对**Activity**的dispatchXXX事件派发进行全局控制,可用于**点击非软键盘区域关闭软键盘功能**等
->2、如自定义Activity也想全局监控,参看**BasisActivity**代码,执行**FastManager.getInstance().getActivityDispatchEventControl().dispatchXXX**即可
+* 1、`FastLib`默认支持**BasisActivity**,主要对**Activity**的dispatchXXX事件派发进行全局控制,可用于**点击非软键盘区域关闭软键盘功能**等
+* 2、如自定义Activity也想全局监控,参看**BasisActivity**代码,执行**FastManager.getInstance().getActivityDispatchEventControl().dispatchXXX**即可
 
 * 触摸事件派发 **dispatchTouchEvent**，可通过**KeyboardHelper**里方法实现**点击非输入框区域关闭软键盘功能**
 **注意:目前Android 该方式有个小瑕疵:点击EditTextA再点击EditTextB 会出现软键盘先关闭再弹起的现象,但是目前是相对最优的方式,笔者观察微信/QQ亦是--微信/QQ的账号密码登录页**
@@ -849,8 +849,8 @@ UserRepository.getInstance().loginPhone(account, password)
 
 #### 2.2.14 Toast效果设置
 
->1、`FastLib`提供的**ToastUtil**仅提供所有系统统一效果设置及单例模式,并不解决系统权限关闭后Toast不弹出等老大难的问题,如开发者要解决权限问题 推荐[DToast](https://github.com/Dovar66/DToast)、[smart-show(SmartToast部分)](https://github.com/the-pig-of-jungle/smart-show#SmartToast%E9%83%A8%E5%88%86)
->2、笔者发现华为某个系统版本自己实现了单例模式的Toast,如开发者频繁调用show()方法会造成Toast不显示问题。故ToastUtil内部过滤华为Rom,不进行Toast单例并提供回调**ToastControl**供开发者定义Toast
+* 1、`FastLib`提供的**ToastUtil**仅提供所有系统统一效果设置及单例模式,并不解决系统权限关闭后Toast不弹出等老大难的问题,如开发者要解决权限问题 推荐[DToast](https://github.com/Dovar66/DToast)、[smart-show(SmartToast部分)](https://github.com/the-pig-of-jungle/smart-show#SmartToast%E9%83%A8%E5%88%86)
+* 2、笔者发现华为某个系统版本自己实现了单例模式的Toast,如开发者频繁调用show()方法会造成Toast不显示问题。故ToastUtil内部过滤华为Rom,不进行Toast单例并提供回调**ToastControl**供开发者定义Toast
 
 * **ToastUtil** 初始化设置属性
 ~~~
@@ -918,9 +918,9 @@ UserRepository.getInstance().loginPhone(account, password)
 
 ### 2.3 FastRetrofit初始化
 
->1、至少使用 **FastRetrofit.getInstance().setBaseUrl(BuildConfig.BASE_URL)**设置全局网络请求BaseUrl
->2、其它参数如**设置超时-setTimeout**、**添加统一请求头addHeader**、**设置日志打印-setLogEnable**、**设置打印json格式化日志-setLogJsonEnable**等
->3、其它配置可通过**getOkHttpClientBuilder**获取**OkHttpClient.Builder**进行个性化定制如**添加cookie拦截器**
+* 1、至少使用 **FastRetrofit.getInstance().setBaseUrl(BuildConfig.BASE_URL)**设置全局网络请求BaseUrl
+* 2、其它参数如**设置超时-setTimeout**、**添加统一请求头addHeader**、**设置日志打印-setLogEnable**、**设置打印json格式化日志-setLogJsonEnable**等
+* 3、其它配置可通过**getOkHttpClientBuilder**获取**OkHttpClient.Builder**进行个性化定制如**添加cookie拦截器**
 
 #### 2.3.1 多BaseUrl 设置
 
@@ -1016,8 +1016,7 @@ public class CookieInterceptor implements Interceptor {
 
 #### 2.3.3 重试机制
 
-> 该功能需配合**RxJava**操作符**retryWhen**实现,传入**FastRetryWhen**即可,可设置重试时间ms及重试次数,如果不满足需求可参考自己修改
-> 建议在请求基类设置,这样就不用每个请求都添加
+> 该功能需配合**RxJava**操作符**retryWhen**实现,传入**FastRetryWhen**即可,可设置重试时间ms及重试次数,如果不满足需求可参考自己修改；建议在请求基类设置,这样就不用每个请求都添加
 
 ~~~
     protected <T> Observable<T> transform(Observable<BaseEntity<T>> observable) {
@@ -1031,8 +1030,7 @@ public class CookieInterceptor implements Interceptor {
 
 #### 2.3.4 带进度监听的文件下载-示例
 
-> 该功能配合**FastDownloadObserver**以实现下载文件路径设置及进度监听
-> 该功能算是简单示例,仅供参考
+> 该功能配合**FastDownloadObserver**以实现下载文件路径设置及进度监听； 该功能算是简单示例,仅供参考
 
 ~~~
  mDownloadObserver = new FastDownloadObserver(fileName, finalMProgressDialog, isRangeEnable) {
