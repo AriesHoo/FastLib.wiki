@@ -465,9 +465,10 @@ android {
 
 #### 2.2.9 网络请求成功/失败结果处理
 
-*  1、请求成功主要用于实现**IFastRefreshLoadView**接口通过**FastRefreshLoadDelegate**代理的**FastRefreshLoadActivity**及**FastRefreshLoadFragment**用于列表数据加载成功后相关统一逻辑处理，并在成功回调**_onNext**调用**FastManager.getInstance().getHttpRequestControl().httpRequestSuccess(IHttpRequestControl httpRequestControl, List<?> list, OnHttpRequestListener listene);**方可全局处理;目前想到这种全局处理方式
-* 2、请求失败需在**RxJava** subscribe使用**FastObserver**或**FastLoadingObserver**,如列表请求如**FastRefreshLoadActivity**及**FastRefreshLoadFragment**子类需传递**IHttpRequestControl**可处理多布局等
-* 3、如开发者自定自定义**subscribe**,只需参看**FastObserver**或**FastLoadingObserver**将**onError**中**Throwable**调用**FastManager.getInstance().getHttpRequestControl().httpRequestError(mHttpRequestControl, e);**即可全局处理异常信息
+*  1、请求成功主要用于实现 **IFastRefreshLoadView** 接口通过 **FastRefreshLoadDelegate** 代理的 **FastRefreshLoadActivity** 及  **FastRefreshLoadFragment** 用于列表数据加载成功后相关统一逻辑处理，并在成功回调 **_onNext** 调用 
+ **FastManager.getInstance().getHttpRequestControl().httpRequestSuccess(IHttpRequestControl httpRequestControl, List<?> list, OnHttpRequestListener listene);** 方可全局处理;目前想到这种全局处理方式
+* 2、请求失败需在 **RxJava** subscribe使用 **FastObserver** 或 **FastLoadingObserver** ,如列表请求如 **FastRefreshLoadActivity** 及 **FastRefreshLoadFragment** 子类需传递 **IHttpRequestControl** 可处理多布局等
+* 3、如开发者自定自定义 **subscribe** ,只需参看 **FastObserver** 或 **FastLoadingObserver** 将 **onError** 中 **Throwable** 调用 **FastManager.getInstance().getHttpRequestControl().httpRequestError(mHttpRequestControl, e);** 即可全局处理异常信息
 
 ~~~
  @Override
