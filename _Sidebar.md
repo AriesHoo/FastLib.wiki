@@ -7,7 +7,7 @@
    - 1.2 [导入FastLib 及三方库](#12-导入fastlib-及三方库)
    - 1.3 [Lambda配置](#13--lambda配置)
 - 二 [初始化](#二)
-   - 2.1 [LoggerManager初始化](#2.1)
+   - 2.1 [LoggerManager初始化](#21-loggermanager)
    - 2.2 [FastManager初始化](#2.2)
       - 2.2.1 [最简初始化](#2.2.1)
       - 2.2.2 [详细初始化](#2.2.2)
