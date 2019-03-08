@@ -43,16 +43,11 @@
 ## 一、开发准备
 
 >1、开发者需要具有一定的 Android 开发能力,以及自我解决问题的能力
-
->2、开发者需对**Retrofit2.x**及**RxJava2.x**有一定了解,至少项目中使用过
-
->3、本库建议直接使用 **Gradle** 远程依赖, 框架已经提供了很多用于扩展的接口, 足以满足日常需求
-
->4、多看注释`FastLib`注释还是很多的，每个类更新记录得也较详细
-
->5、注意解决**Androidx**与**support**包不能共存问题-建议可以使用**Android Studio** 带的**Refactor->Migrate to AndroidX**功能
-
->6、本库是笔者业余时间开发、在自己项目中也在使用，会及时的更新和维护。如有使用过程BUG请先参看[**issus**](https://github.com/AriesHoo/FastLib/issues)没有解决的[**提交新issue**](https://github.com/AriesHoo/FastLib/issues/new) ,提交中一定要说明**使用版本**,能提交使用代码最佳
+2、开发者需对**Retrofit2.x**及**RxJava2.x**有一定了解,至少项目中使用过
+3、本库建议直接使用 **Gradle** 远程依赖, 框架已经提供了很多用于扩展的接口, 足以满足日常需求
+4、多看注释`FastLib`注释还是很多的，每个类更新记录得也较详细
+5、注意解决**Androidx**与**support**包不能共存问题-建议可以使用**Android Studio** 带的**Refactor->Migrate to AndroidX**功能
+6、本库是笔者业余时间开发、在自己项目中也在使用，会及时的更新和维护。如有使用过程BUG请先参看[**issus**](https://github.com/AriesHoo/FastLib/issues)没有解决的[**提交新issue**](https://github.com/AriesHoo/FastLib/issues/new) ,提交中一定要说明**使用版本**,能提交使用代码最佳
 
 ### 1.1 Gradle配置
 
