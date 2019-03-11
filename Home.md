@@ -14,7 +14,7 @@
 * Fragment 懒加载封装
 * 快速实现**Activity滑动返回**、**下拉刷新+自动加载更多**、**沉浸式状态栏+导航栏**等
 * 解决一些老大难问题：**Tab+Fragment 当Activity回收后Fragment 重叠-FastMainActivity**、**软键盘无法弹起-KeyboardHelper**、**状态栏文字转换-StatusBarUtil**、**不同Fragment切换状态栏文字颜色变换-BasisFragment+StatusBarUtil**、**Android 7.0 fileprovider-FastFileUtil**、**Android 9.0 network security policy问题**等
-* 提供众多常用工具类：**ToastUtil-统一样式吐司**、**FastFormatUtil-快速格式化时间、字节单位、double类型小数点保留几位**、**SizeUtil-尺寸转换屏幕宽高获取**、**SPUtil-暂存数据**等
+* 提供众多常用工具类：**ToastUtil-统一样式吐司**、**FastFormatUtil-快速格式化时间、内存字节单位、double类型小数点保留几位**、**SizeUtil-尺寸转换屏幕宽高获取**、**SPUtil-暂存数据**等
 
 ## 包结构
 
@@ -1596,8 +1596,8 @@ private void uploadFile(List<String> listFile) {
 * KeyboardHelper **with(Activity activity)** 传入控制Activity
 * **setLogEnable(boolean logEnable)** 设置是否打印内部日志
 * **setOnKeyboardVisibilityChangedListener(OnKeyboardVisibilityChangedListener listener)** 设置软键盘开启关闭监听
-* **setEnable()** 设置监听 通过  widow.setSoftInputMode WindowManager.LayoutParams.SOFT_INPUT_STATE_HIDDEN
-                | WindowManager.LayoutParams.SOFT_INPUT_ADJUST_RESIZE 控制软键盘模式--推荐使用
+* **setEnable()** 设置监听 通过  **widow.setSoftInputMode WindowManager.LayoutParams.SOFT_INPUT_STATE_HIDDEN
+                | WindowManager.LayoutParams.SOFT_INPUT_ADJUST_RESIZE** 控制软键盘模式--推荐使用
 * **setEnable(int mode)**  自定义传入键盘模式
 * **setDisable**  清除键盘模式并关闭View.getViewTreeObserver.removeOnGlobalLayoutListener监听
 
