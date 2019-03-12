@@ -919,7 +919,7 @@ UserRepository.getInstance().loginPhone(account, password)
 
 ### 2.3 FastRetrofit初始化
 
-* 1、至少使用 **FastRetrofit.getInstance().setBaseUrl(BuildConfig.BASE_URL)**设置全局网络请求BaseUrl
+* 1、至少使用 **FastRetrofit.getInstance().setBaseUrl(BuildConfig.BASE_URL)** 设置全局网络请求BaseUrl
 * 2、其它参数如**设置超时-setTimeout**、**添加统一请求头addHeader**、**设置日志打印-setLogEnable**、**设置打印json格式化日志-setLogJsonEnable**等
 * 3、其它配置可通过**getOkHttpClientBuilder**获取**OkHttpClient.Builder**进行个性化定制如**添加cookie拦截器**
 
@@ -1196,7 +1196,7 @@ private void uploadFile(List<String> listFile) {
 
 > 通过继承**FastTitleActivity/FastTitleFragment**快速实现带**TitleBarView**的**Activity/Fragment**
 
-* 继承**FastTitleActivity/FastTitleFragment**并通过**getContentLayout()**返回layout
+* 继承**FastTitleActivity/FastTitleFragment**并通过 **getContentLayout()** 返回layout
 
 ~~~
    @Override
