@@ -250,7 +250,7 @@ android {
 
 #### 2.2.3 Activity滑动返回SwipeBackLayout设置
 
-* 1、该功能依赖`BGASwipeBackLayout-Android`,可不用应用主题设置 **<item name="android:windowIsTranslucent">true</item>** ,虽说加上属性效果更佳，但是会引起两个情况**(一)targetSdk设置成27及以上如果Activity有设置屏幕横竖屏操作会造成应用崩溃 Only fullscreen activities can request orientation** (二)**快速点击跳转页面相关按钮一定概率显示系统桌面**;开发者自行决定
+* 1、该功能依赖`BGASwipeBackLayout-Android`,可不用应用主题设置 **<item name="android:windowIsTranslucent">true</item>** ,虽说加上属性效果更佳，但是会引起两个情况 **(一)、targetSdk设置成27及以上如果Activity有设置屏幕横竖屏操作会造成应用崩溃 Only fullscreen activities can request orientation (二)、 快速点击跳转页面相关按钮一定概率显示系统桌面** ;开发者自行决定
 *  2、`FastLib`注册生命周期回调并在**onActivityCreated**回调进行相关设置,故可以对其它三方库里的Activity实现相同滑动返回效果
 *  3、回调中传递**Activity**对象,开发者也可通过该对象过滤掉你不想执行的操作
 *  4、如果整个应用不想使用滑动返回功能**isSwipeBackEnable return false**即可
