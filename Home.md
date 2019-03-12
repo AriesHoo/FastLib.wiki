@@ -1380,6 +1380,8 @@ private void uploadFile(List<String> listFile) {
 
 > `FastLib`提供；系统**Toast** 工具单例模式封装，仍然存在权限关闭Toast无法弹出问题,如开发者要解决权限问题 推荐[DToast](https://github.com/Dovar66/DToast)、[smart-show(SmartToast部分)](https://github.com/the-pig-of-jungle/smart-show#SmartToast%E9%83%A8%E5%88%86)
 
+![ToastUtil预览](https://upload-images.jianshu.io/upload_images/2828782-99c56c9de0c6c6f3.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+
 * **show(int content)** 普通
 * **show(CharSequence content)**
 * **showSuccess(int msg)** 成功
@@ -1393,6 +1395,8 @@ private void uploadFile(List<String> listFile) {
 
 > `FastLib`提供；**SharedPreferences** 暂存数据工具类，**getSharedPreferences** 参数那么 默认为应用包名
 
+![SPUtil预览](https://upload-images.jianshu.io/upload_images/2828782-9427bb40560e594d.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+
 * **put(Context context, String key, Object object)** 存放数据 
 * Object **get(Context context, String key, Object def)** 取数据
 * boolean **remove(Context context, String key)** 根据key清除数据
@@ -1403,6 +1407,8 @@ private void uploadFile(List<String> listFile) {
 ### 4.3 SizeUtil-尺寸转换工具
 
 >`FastLib`提供； 尺寸获取及转换工具，使用**Resources.getSystem()**无需传入**Context**
+
+![SizeUtil预览](https://upload-images.jianshu.io/upload_images/2828782-2ea92d85fe55e0b9.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 
 * int **getScreenWidth()** 获取屏幕宽度
 * int **getScreenHeight()** 获取屏幕高度
@@ -1415,6 +1421,8 @@ private void uploadFile(List<String> listFile) {
 
 > `FastLib`提供；快速格式化工具，包括**时间格式化**、**内存单位格式化**、**double保留几位小数**等功能
 
+![FastFormatUtil预览](https://upload-images.jianshu.io/upload_images/2828782-71e0d757ce1850ce.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+
 * String **formatTime(long time, String format)** 格式化时间  yyyy-MM-dd HH:mm:ss
 * String **formatTime(Date time, String format)** 格式化时间  yyyy-MM-dd HH:mm:ss
 * String **formatDataSize(long dataSize)** 格式化内存单位四舍五入保留两位小数
@@ -1425,6 +1433,8 @@ private void uploadFile(List<String> listFile) {
 ### 4.5 SnackBarUtil-Snackbar工具
 
 >`FastLib`提供； **Snackbar**快速设置工具，链式调用
+
+![SnackBarUtil预览](https://upload-images.jianshu.io/upload_images/2828782-6ecc51c777b8fcc3.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 
 * SnackBarUtil **with(@NonNull final View mParent)** 依赖View
 * **setMessage(@NonNull final CharSequence msg)** 设置信息
@@ -1444,6 +1454,8 @@ private void uploadFile(List<String> listFile) {
 
 >`FastLib`提供；包含应用常用功能如：**Activity跳转**、**获取版本号**等
 
+![FastUtil预览](https://upload-images.jianshu.io/upload_images/2828782-1e107acfe65ef769.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+
 * CharSequence **getAppName(Context context)** 获取应用名称
 * int **getRandom(int max, int min)**  获取 min - max的随机数
 * View **getRootView(Activity activity)**  获取Activity 根布局 
@@ -1462,6 +1474,8 @@ private void uploadFile(List<String> listFile) {
 
 > `FastLib` 提供；应用Activity堆栈工具类，通过监听**Activity**生命周期添加、移除故可管理应用所有Activity包括三方库；单例模式
 
+![FastStackUtil预览](https://upload-images.jianshu.io/upload_images/2828782-ad40367ecb4b4b32.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+
 * Stack<Activity> **getStack()** 获取堆栈
 * Activity **getCurrent()** 获取栈顶 Activity
 * Activity **getPrevious()** 获取前一个Activity 
@@ -1476,6 +1490,8 @@ private void uploadFile(List<String> listFile) {
 ### 4.8 GlideManager-Glide加载工具
 
 > `FastLib`提供；常用 **Glide** 加载图片方式
+
+![GlideManager预览](https://upload-images.jianshu.io/upload_images/2828782-27e25090b46cdfd9.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 
 * **setPlaceholderColor(@ColorInt int placeholderColor)** 设置默认占位ColorDrawable
 * **setPlaceholderRoundRadius(float placeholderRoundRadius)** 设置圆角弧度
@@ -1500,11 +1516,15 @@ private void uploadFile(List<String> listFile) {
 
 > `FastLib`提供；**Logger** 常用模式，通过3种**init**方式设置**TAG**、**是否打印**、**扩展配置**，全局**TAG**，支持设置单独**TAG**
 
+![LoggerManager预览](https://upload-images.jianshu.io/upload_images/2828782-80200a4f8a9a666f.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+
 * 具体方法同**Logger**这里不做方法罗列
 
 ### 4.10 TabLayoutManager-TabLayout使用工具
 
 > `FastLib`提供；**TabLayoutManager** 支持快速设置**TabLayout**三种layout **SlidingTabLayout**、**CommonTabLayout**、**SegmentTabLayout** 配合**ViewPager**实现水平滑动**Fragment**，减少重复代码量；快速实现主页滑动切换Fragment**FastMainActivity**亦是使用本工具类实现
+
+![TabLayoutManager预览](https://upload-images.jianshu.io/upload_images/2828782-01f968874d64c7d4.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 
 * **setCommonTabData(FragmentActivity activity, final CommonTabLayout tabLayout, final ViewPager viewPager,
                                  ArrayList<CustomTabEntity> tabs, List<Fragment> fragments, final OnTabSelectListener listener)** 快速设置CommonTabLayout 滑动并支持position变化监听
@@ -1517,6 +1537,8 @@ private void uploadFile(List<String> listFile) {
 
 > `UIWidget:widget-core` 提供；状态栏文字颜色处理相关工具
 
+![StatusBarUtil预览](https://upload-images.jianshu.io/upload_images/2828782-1cdbcddd27a981bd.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+
 * int **setStatusBarLightMode(Activity activity)** 设置状态栏浅色模式（状态栏文字黑色）返回值 0-不支持；1-MIUI；2-FlyMe ;3-Android M 
 * int **setStatusBarDarkMode(Activity activity)** 设置状态栏深色模式（状态栏文字白色）返回值 0-默认值本身就不支持黑白色变化默认白色文字；1-MIUI；2-FlyMe ;3-Android M 
 * boolean **isSupportStatusBarFontChange** 判断是否支持状态栏文字颜色变换
@@ -1525,6 +1547,8 @@ private void uploadFile(List<String> listFile) {
 ### 4.12 StatusViewHelper-状态栏沉浸帮助类
 
 > `UIWidget:widget-core` 提供；设置**Activity** 沉浸状态栏效果帮助类，链式调用；未做撤销方法建议一个Activity只做一次操作
+
+![StatusViewHelper预览](https://upload-images.jianshu.io/upload_images/2828782-9fb28f7782740bdf.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 
 * StatusViewHelper **with(Activity activity)** 传入目标Activity
 * **setLogEnable(boolean logEnable)** 设置是否打印内部日志
@@ -1541,6 +1565,8 @@ private void uploadFile(List<String> listFile) {
 ### 4.13 RomUtil-ROM判断工具
 
 > `UIWidget:widget-core` 提供；用于检测ROM厂商 国内ROM 主要通过**android.os.SystemProperties**判断
+
+![RomUtil预览](https://upload-images.jianshu.io/upload_images/2828782-8e82e5b0ce6e2e28.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 
 * boolean **isMIUI()** 是否MIUI-小米ROM
 * String **getMIUIVersion()** 获取MIUI版本
@@ -1565,6 +1591,8 @@ private void uploadFile(List<String> listFile) {
 
 > `UIWidget:widget-core` 提供；导航栏相关值获取工具
 
+![NavigationBarUtil预览](https://upload-images.jianshu.io/upload_images/2828782-19fe505945f877ab.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+
 * boolean **isOpenFullScreenGestures(Context context)** 是否开启全面屏手势-支持小米 VIVO 华为 三星 
 * boolean **hasNavBar(Activity activity)** 是否有导航栏 开启全面屏返回false 
 * int **getNavigationBarHeight(Activity activity)** 获取导航栏高度 可设置导航栏不管是否开启都会获取到值'
@@ -1574,6 +1602,8 @@ private void uploadFile(List<String> listFile) {
 ### 4.15 NavigationViewHelper-导航栏沉浸帮助类
 
 > `UIWidget:widget-core` 提供；虚拟导航栏沉浸帮助类配合**NavigationBarUtil**、配合**KeyboardHelper** 控制底部输入框，链式调用；未设置复位方式建议调用一次即可
+
+![NavigationViewHelper预览](https://upload-images.jianshu.io/upload_images/2828782-867fd74bc4fb5a7b.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 
 * NavigationViewHelper **with(Activity activity)** 传入需要控制的Activity
 * **setLogEnable(boolean logEnable)** 是否打印内部日志
@@ -1592,6 +1622,8 @@ private void uploadFile(List<String> listFile) {
 ### 4.16 KeyboardHelper-软键盘帮助类/工具
 
 > `UIWidget:widget-core` 提供；用于**控制底部软件盘弹起-链式调用**及**静态方法操作软键盘**等功能帮助类；
+
+![KeyboardHelper预览](https://upload-images.jianshu.io/upload_images/2828782-5cb3296257f5cd40.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 
 * KeyboardHelper **with(Activity activity)** 传入控制Activity
 * **setLogEnable(boolean logEnable)** 设置是否打印内部日志
@@ -1614,6 +1646,8 @@ private void uploadFile(List<String> listFile) {
 ### 4.17 FindViewUtil-查找子View工具
 
 > `UIWidget:widget-core` 提供；用于查找某个**ViewGroup**下**View** 功能
+
+![FindViewUtil预览](https://upload-images.jianshu.io/upload_images/2828782-4e362cc357e849c1.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 
 * <T extends View> T **getTargetView(View rootView, Class<? extends View> targetClass, int id)** 查询目标View 下某个id的某类View 根据目标Class查询
 
