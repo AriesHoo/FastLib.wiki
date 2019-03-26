@@ -1376,7 +1376,7 @@ private void uploadFile(List<String> listFile) {
 
 ### 3.5 新增：快速实现下拉刷新Activity/Fragment
 
-`2.1.3 版本` 抽离 **IFastRefreshView** 接口 Activity/Fragment 只需实现接口 **IFastRefreshView** ，用户只需在 **onRefresh** 回调进行相关操作即可
+`2.2.13 版本` 抽离 **IFastRefreshView** 接口 Activity/Fragment 只需实现接口 **IFastRefreshView** ，用户只需在 **onRefresh** 回调进行相关操作即可
 
 ~~~
     /**
