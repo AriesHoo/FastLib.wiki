@@ -1231,6 +1231,8 @@ private void uploadFile(List<String> listFile) {
     }
 ~~~
 
+* `2.2.13版本`新增通过实现 **IFastTitleBarView**接口以实现全局TitleBarView设置功能-其它和继承 **FastTitleActivity/FastTitleFragment** 效果一致；xml仍需自己设置TitleBarView；按需使用
+
 ### 3.3 快速搭建带TitleBar+RecyclerView+下拉刷新的Activity/Fragment 
 
 > 通过继承**FastTitleRefreshLoadFragment/FastRefreshLoadActivity**快速搭建相关UI页面；不需**TitleBarView** 的Fragment继承**FastRefreshLoadFragment**即可/不需**TitleBarView** 的Activity layout不添加TitleBarView即可。
@@ -1371,6 +1373,51 @@ private void uploadFile(List<String> listFile) {
         });
     }
 ~~~
+
+### 3.5 新增：快速实现下拉刷新Activity/Fragment
+
+`2.1.3 版本` 抽离 **IFastRefreshView** 接口 Activity/Fragment 只需实现接口 **IFastRefreshView** ，用户只需在 **onRefresh** 回调进行相关操作即可
+
+~~~
+    /**
+     * 获取下拉刷新头布局 建议通过{@link #setRefreshLayout(SmartRefreshLayout)} {@link SmartRefreshLayout#setRefreshHeader(RefreshHeader)}修改
+     *
+     * @return 下拉刷新头
+     */
+    @Deprecated
+    default RefreshHeader getRefreshHeader() {
+        return null;
+    }
+
+    /**
+     * 需要下拉刷新的布局 --可以是Activity根布局、Fragment 不要传根布局(除非根布局为SmartRefreshLayout)
+     *
+     * @return
+     */
+    default View getContentView() {
+        return null;
+    }
+
+    /**
+     * 是否支持下拉刷新功能
+     *
+     * @return
+     */
+    default boolean isRefreshEnable() {
+        return true;
+    }
+
+    /**
+     * 回调设置的SmartRefreshLayout
+     *
+     * @param refreshLayout
+     */
+    default void setRefreshLayout(SmartRefreshLayout refreshLayout) {
+
+    }
+~~~
+
+**特别提醒** :因`FastLib`默认以 **Activity/Fragment 根布局** 进行查找  **SmartRefreshLayout** ，如查找不到会默认将根布局从通过 **getParent()** 获取父容器然后根布局移除然后新建 **SmartRefreshLayout** 作为根布局 将原始根布局作为 **SmartRefreshLayout** 的唯一子view以达到实现下拉刷新的目的；但是Fragment 根布局 获取不到父容器 **getParent()** 返回为null，故如在Fragment使用下拉刷新有两种方式 一、Fragment 根布局为 **SmartRefreshLayout** 二、Fragment 根布局不为 **SmartRefreshLayout** 需重写 **IFastRefreshView**  **View getContentView()** 返回需包裹的View 对象，具体可参看 **Demo MineFragment** ； **Activity 无任何限制** 
 
 ## 四、工具类
 
@@ -1564,7 +1611,7 @@ private void uploadFile(List<String> listFile) {
 
 ### 4.13 RomUtil-ROM判断工具
 
-> `UIWidget:widget-core` 提供；用于检测ROM厂商 国内ROM 主要通过**android.os.SystemProperties**判断
+> `UIWidget:widget-core` 提供；用于检测ROM厂商 国内ROM 主要通过 **android.os.SystemProperties** 判断
 
 ![RomUtil预览](https://upload-images.jianshu.io/upload_images/2828782-8e82e5b0ce6e2e28.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 
